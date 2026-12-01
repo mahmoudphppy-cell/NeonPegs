@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Neon Pegs</string>
+    <string name="pull_to_launch">Pull to launch</string>
+    <string name="points">Points: </string>
+    <string name="gold_target">Gold Target</string>
